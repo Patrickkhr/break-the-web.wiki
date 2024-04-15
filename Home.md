@@ -29,8 +29,12 @@ Analyse features Delta Sports.
 ### Opportunities en Diagnostics
 
 Het element dat voor de meeste vertraging zorgt is de image in de header de image wordt traag geladen omdat de image best groot is.
-Dit zou kunnen worden opgelost door de image te preloaden. 
-Ook door het gebruik van 3rd party resources wordt de site trager zoals fontawesome
+Ook door het gebruik van 3rd party resources wordt de site trager zoals fontawesome, ook kunnen ze hun css en javascript bestanden opschonen en de bestanden die ze niet meer gebruiken verwijderen
+
+Dit zou kunnen worden opgelost door de image te preloaden.
+Ze kunnen hun bestanden opschonen of kleiner maken om de website sneller te maken.
+Geen 3rd party resources gebruiken voor icons/fonts. 
+
 
 
 ## 2. Custom fonts/Icon fonts
