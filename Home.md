@@ -45,6 +45,8 @@ Dit zouden ze kunnen oplossen door fallback svg's te gebruiken zodat als de font
 
 <img width="478" alt="image" src="https://github.com/Patrickkhr/break-the-web/assets/143999685/fee74783-ff73-4337-be71-fe68fa1da9ac">
 
+<img width="355" alt="image" src="https://github.com/Patrickkhr/break-the-web/assets/143999685/2d1a20a6-78cd-459d-96a5-76f2ed0f0b34">
+
 <img width="421" alt="image" src="https://github.com/Patrickkhr/break-the-web/assets/143999685/8272657e-23e1-41b6-8c08-7be68f9f3e1c">
 
 
