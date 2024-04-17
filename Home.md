@@ -41,7 +41,7 @@ Geen 3rd party resources gebruiken voor icons/fonts.
 
 Ik had de fonts op de website uitgezet en ben er daardoor achtergekomen dat als de fonts en icons niet geladen worden de tekst naar default text gaat. Ook gaan de ruimtes en de icons van de knoppen kapot, de slider werkt nog wel maar het is alleen niet meer duidelijk waar de knoppen voor staan. 
 
-Dit zouden ze kunnen oplossen door fallback svg's te gebruiken zodat als de fontawesome icons niet geladen kunnen worden en toch nog pijlen staan
+Dit zouden ze kunnen oplossen door fallback svg's te gebruiken zodat als de fontawesome icons niet geladen kunnen worden en toch nog pijlen staan en hetzelfde geld voor de social icons in de footer
 
 <img width="478" alt="image" src="https://github.com/Patrickkhr/break-the-web/assets/143999685/fee74783-ff73-4337-be71-fe68fa1da9ac">
 
