@@ -31,13 +31,30 @@ Analyse features Delta Sports.
 Het element dat voor de meeste vertraging zorgt is de image in de header de image wordt traag geladen omdat de image best groot is.
 Ook door het gebruik van 3rd party resources wordt de site trager zoals fontawesome, ook kunnen ze hun css en javascript bestanden opschonen en de bestanden die ze niet meer gebruiken verwijderen
 
-Dit zou kunnen worden opgelost door de image te preloaden.
-Ze kunnen hun bestanden opschonen of kleiner maken om de website sneller te maken.
+Dit zou kunnen worden opgelost door de image te preloaden.  
+Ze kunnen hun bestanden opschonen of kleiner maken om de website sneller te maken.  
 Geen 3rd party resources gebruiken voor icons/fonts. 
 
 
 
 ## 2. Custom fonts/Icon fonts
 
+Ik had de fonts op de website uitgezet en ben er daardoor achtergekomen dat als de fonts en icons niet geladen worden de tekst naar default text gaat. Ook gaan de ruimtes en de icons van de knoppen kapot, de slider werkt nog wel maar het is alleen niet meer duidelijk waar de knoppen voor staan. 
+
+Dit zouden ze kunnen oplossen door fallback svg's te gebruiken zodat als de fontawesome icons niet geladen kunnen worden en toch nog pijlen staan
+
+<img width="478" alt="image" src="https://github.com/Patrickkhr/break-the-web/assets/143999685/fee74783-ff73-4337-be71-fe68fa1da9ac">
+
+<img width="421" alt="image" src="https://github.com/Patrickkhr/break-the-web/assets/143999685/8272657e-23e1-41b6-8c08-7be68f9f3e1c">
+
+
+
 ## 3. Content/Ad blockers
+
+Er staan geen ads op de pagina dus ik zag niks wat niet meer werkte, alleen werd de website een heel klein beetje slomer.
+
+<img width="693" alt="image" src="https://github.com/Patrickkhr/break-the-web/assets/143999685/9b162ab3-5aff-4d5e-be41-fcd5e85765e8">
+
+<img width="696" alt="image" src="https://github.com/Patrickkhr/break-the-web/assets/143999685/a8076c9e-9663-4e3b-a163-6aba04d055b5">
+
 
